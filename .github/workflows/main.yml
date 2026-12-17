@@ -1,13 +1,10 @@
-
 name: Gerar APK do Meu Saldo
-
 on:
   workflow_dispatch:
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout do codigo
         uses: actions/checkout@v4
